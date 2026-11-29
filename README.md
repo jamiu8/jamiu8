@@ -1,33 +1,28 @@
 # Hi there, I'm Jamiu! 👋
 
-![Banner Image](your_banner_image_url_here)
-
 ## About Me 🚀
 
-I'm a passionate Lawyer and Data science and backend student with a deep experience in the Nigerian Legal System. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm an intense and continuous learner, passionate about building systems that inspire me intellectually and contribute meaningfully to the world. My primary interests lie in designing and building efficient, scalable and reliable infrastructure systems, from database architecture and cloud services to backend engineering, automation, and continuous integration and deployment (CI/CD).
 
-- 🌱 Currently learning: Data science and Backend engineering
-- 🔭 Working on: data science and backend projects
-- 🌍 Languages: Python C Javascript
-- 📫 How to reach me:+2348060423143(whatsapp), https://sites.google.com/view/jamiuamure/home
-- ⚡ Fun fact: a learner who keeps failing anad learning from those failures
+I enjoy understanding how systems work under the hood, solving complex engineering problems, and building practical solutions with an emphasis on performance, reliability, maintainability, and good engineering standards. I'm particularly driven by projects that challenge me to learn, experiment, and push the boundaries of what I can build.
 
-## My Skills 🧠
-
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C]
-![python]
-*Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
+- 🌍 **Languages:** Python, SQL, C, Bash
+- ⚙️ **Data Engineering:** dbt, Apache Airflow, Databricks, Pandas, PySpark, streamlit.
+- 🗄️ **Databases:** PostgreSQL, MySQL, Redis
+- ☁️ **Cloud & Infrastructure:** AWS, Docker, Kubernetes, Terraform
+- 🔧 **Backend Development:** FastAPI, Django, REST APIs, JSON
+- 🚀 **DevOps & CI/CD:** Git, GitHub, GitHub Actions, Linux, Docker Compose, Jenkins
+- 📊 **Data Processing & Analytics:** NumPy, Apache Spark, ETL/ELT, Data Pipelines, Data Modelling
+- 🧪 **Testing & Quality:** Pytest, Unit Testing, Integration Testing, Data Validation
+- 🏗️ **Core Interests:** Database Engineering, Distributed Systems, Backend Architecture, Cloud Infrastructure, System                                 Design, Automation, Scalability and Reliability 
 
 ## Featured Projects 💻
 
-### [Project 1 Title](project_1_link)
+### Critical Minerals Data Engineering Pipeline
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
+**Critical Minerals Data Engineering Pipeline** is a **ELT&ETL project dealing with data surroundind the Nigerian Critical Mineral Sector** built with **python, dbt, airflow**. This project demonstrates my ability to **create an autonomous system that extracts data from multiple sources, including APIs, Excel workbooks, CSV files, and compressed archives, and transforming them into structured, relational data suitable for downstream analytics and research.**. You can check out the repository [here](project_1_repository_link).
 
 ### [Project 2 Title](project_2_link)
 
@@ -46,15 +41,3 @@ I'm a passionate Lawyer and Data science and backend student with a deep experie
 
 <!--
 **jamiu8/jamiu8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
