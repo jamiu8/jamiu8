@@ -24,11 +24,11 @@ I enjoy understanding how systems work under the hood, solving complex engineeri
 
 **Critical Minerals Data Engineering Pipeline** is a **ELT&ETL project dealing with data surroundind the Nigerian Critical Mineral Sector** built with **python, dbt, airflow**. This project demonstrates my ability to **create an autonomous system that extracts data from multiple sources, including APIs, Excel workbooks, CSV files, and compressed archives, and transforming them into structured, relational data suitable for downstream analytics and research.**. You can check out the repository [here](project_1_repository_link).
 
-### [Project 2 Title](project_2_link)
+### Operational Insights Dashboard (https://github.com/jamiu8/Operational_Insights_Dashboard/tree/main)
 
 ![Project 2 Screenshot](project_2_screenshot_url)
 
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
+**Operational Insights Dashboard** is an **interactive and reusable operational analytics dashboard designed to help organizations monitor business performance, evaluate operational efficiency, and identify potential anomalies in their processes.** built with **Python · Streamlit, Pandas, Plotly, Scikit-learn**. This project showcases my skills in **building a reusable operational intelligence tool that enables organizations to transform raw operational data into meaningful performance indicators, identify inefficiencies, and make more informed business decisions.**. You can check out the repository [here]((https://github.com/jamiu8/Operational_Insights_Dashboard/tree/main)).
 
 ## Get in Touch 📬
 
